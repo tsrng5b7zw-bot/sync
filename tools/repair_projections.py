@@ -9,7 +9,9 @@ proj_*.raw.local.txt):
     model, from the second week on for the gradient-boosting model. Backtest GW3-11 of 2026/27: after such a
     rise players scored 0.4 to 1.0 points a week less than the new forecast; on held-out gameweeks the
     pull-back removed that bias, and the best replacement for a regular starter outscored him by 9.1 points
-    over five gameweeks against 7.8 without it (better or level in all five windows).
+    over five gameweeks against 7.8 without it (better or level in all five windows). A rise that comes with
+    better availability than a week earlier (a flag or a ban gone, back in the side) is left as published:
+    that is news, not form.
   * --restore 'Name (TEAM);...' sets a player back to last week's forecast in all three models: for a starter
     the models marked down after a short outing that the news explains, such as being taken off after a
     team-mate's red card. Never automatic. Over four seasons (2022/23 to 2025/26) a regular starter who came
@@ -77,6 +79,38 @@ def raw_copy(f):
     return Path(f.replace(".txt", ".raw.local.txt"))
 
 
+def last_open_p_start(out_dir, g0, deadline):
+    """{element: p_start} from the open model's last file made for gameweek g0 before its deadline."""
+    pat = re.compile(r"projections_gw(\d+)_(\d{8}T\d{6}Z)")
+    best = None
+    for f in out_dir.glob(f"projections_gw{g0}_*.csv"):
+        m = pat.search(f.name)
+        if not m or int(m.group(1)) != g0 or not bt.safe(f):
+            continue
+        t = dt.datetime.strptime(m.group(2), "%Y%m%dT%H%M%SZ").replace(tzinfo=dt.timezone.utc)
+        if t < deadline and (best is None or t > best[0]):
+            best = (t, f)
+    out = {}
+    if best:
+        for r in bt.rows_of(best[1]):
+            el, p = bt.num(r.get("element")), bt.num(r.get("p_start"))
+            if el is not None and p is not None:
+                out[int(el)] = p
+    return out
+
+
+def last_hgb_avail(files, g0):
+    """{element: availability} from the gradient-boosting model's archived file for gameweek g0."""
+    match = [f for f in files if re.search(rf"GW{g0}\.csv$", f.name) and bt.safe(f)]
+    out = {}
+    if match:
+        for r in bt.rows_of(match[-1]):
+            el, a = bt.num(r.get("player_id")), bt.num(r.get(f"GW{g0}_availability"))
+            if el is not None and a is not None:
+                out[int(el)] = a
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", default="data_pull")
@@ -107,16 +141,19 @@ def main():
                 squad.add(f"{m.group(1)} ({m.group(2)})")
 
     S = bt.Store()
+    prev_av = {"open": {}, "hgb": {}}
     if prev >= 1:
         with tempfile.TemporaryDirectory() as tmp:
             try:
                 od = bt.clone(bt.OPEN_REPO, ["out/projections_gw*.csv"], tmp, "open")
                 bt.load_open(od / "out", deadlines, [prev], S)
+                prev_av["open"] = last_open_p_start(od / "out", prev, deadlines[prev])
             except Exception as ex:
                 print(f"! last week's open-model file not read ({type(ex).__name__})")
             try:
                 hd = bt.clone(bt.HGB_REPO, ["predictions/archive/*/GW*.csv"], tmp, "hgb")
                 bt.load_hgb(sorted(hd.glob("predictions/archive/*/GW*.csv")), deadlines, [prev], S)
+                prev_av["hgb"] = last_hgb_avail(sorted(hd.glob("predictions/archive/*/GW*.csv")), prev)
             except Exception as ex:
                 print(f"! last week's gradient-boosting file not read ({type(ex).__name__})")
         if restore:
@@ -157,8 +194,15 @@ def main():
             out.append(new)
         return out
 
+    rose = set()                                 # availability up on last week: a status change, not a jump in form
+    for src, col in (("open", "p_start"), ("hgb", "avail")):
+        for r in cur.get(src, ([], []))[1]:
+            el, now_av = key.get((r.get("name"), r.get("team"))), num(r.get(col))
+            was = prev_av[src].get(el)
+            if el is not None and now_av is not None and was is not None and was < 0.9 * now_av:
+                rose.add(el)
     five = lambda v: sum(x for x in v[:5] if x is not None)
-    stats, done = [], set()
+    stats, done, back = [], set(), set()
     for src in ("open", "hgb", "house"):
         if src not in cur:
             continue
@@ -172,6 +216,10 @@ def main():
             who = f"{r.get('name')} ({r.get('team')})"
             force = who in restore
             if src == "house" and not force:
+                continue
+            if not force and key.get((r.get("name"), r.get("team"))) in rose:
+                if steady(src, r, weeks, False) is not None:
+                    back.add(who)
                 continue
             new = steady(src, r, weeks, force)
             if new is None:
@@ -198,6 +246,9 @@ def main():
           f"gradient-boosting model (forecast up over 10% in a week; 70% of the rise taken back, 35% above a 60% rise)")
     for s in sorted(jumps, key=lambda s: (s[1] not in squad, s[0]))[:12]:
         print(f"  {'*' if s[1] in squad else ' '} {s[1]:24s} {s[2]:5s} {s[3]:5.1f} -> {s[4]:5.1f} over five gameweeks")
+    if back:
+        print(f"  left as published, the rise being a return from a flag, a ban or the bench: {len(back)} "
+              f"({', '.join(sorted(back, key=lambda w: (w not in squad, w))[:6])})")
     for s in stats:
         if s[5]:
             print(f"RESTORED {s[1]} in the {s[2]} model: {s[3]:.1f} -> {s[4]:.1f} over five gameweeks (last week's forecast)")
