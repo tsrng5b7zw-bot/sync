@@ -1,0 +1,351 @@
+{
+ "10": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 5,
+   "bboost": 152,
+   "freehit": 5,
+   "none": 836,
+   "wildcard": 5
+  },
+  "coverage": 1.0,
+  "cutoff_total_points": 754,
+  "found": 1003,
+  "gw_points_mean": 76.67,
+  "histories_missing": 0,
+  "hit_points_mean": 0.1,
+  "managers": 1003,
+  "now_within": {
+   "1000": 567,
+   "10000": 970,
+   "100000": 1003
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:18:40+00:00",
+  "rank_after_gw": 10,
+  "ranked_then_within": {
+   "1000": 1003,
+   "10000": 1003,
+   "100000": 1003
+  },
+  "top": 1000
+ },
+ "11": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 12,
+   "bboost": 64,
+   "freehit": 1,
+   "none": 914,
+   "wildcard": 14
+  },
+  "coverage": 1.0,
+  "cutoff_total_points": 792,
+  "found": 1005,
+  "gw_points_mean": 41.82,
+  "histories_missing": 0,
+  "hit_points_mean": 0.06,
+  "managers": 1005,
+  "now_within": {
+   "1000": 675,
+   "10000": 1005,
+   "100000": 1005
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:19:19+00:00",
+  "rank_after_gw": 11,
+  "ranked_then_within": {
+   "1000": 1005,
+   "10000": 1005,
+   "100000": 1005
+  },
+  "top": 1000
+ },
+ "2": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 108,
+   "bboost": 12,
+   "freehit": 3,
+   "none": 136
+  },
+  "coverage": 0.259,
+  "cutoff_total_points": 211,
+  "found": 259,
+  "gw_points_mean": 126.17,
+  "histories_missing": 0,
+  "hit_points_mean": 0.02,
+  "managers": 259,
+  "now_within": {
+   "1000": 26,
+   "10000": 106,
+   "100000": 259
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:12:54+00:00",
+  "rank_after_gw": 2,
+  "ranked_then_within": {
+   "1000": 259,
+   "10000": 259,
+   "100000": 259
+  },
+  "top": 1000
+ },
+ "3": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 73,
+   "bboost": 1,
+   "freehit": 206,
+   "none": 15,
+   "wildcard": 19
+  },
+  "coverage": 0.314,
+  "cutoff_total_points": 269,
+  "found": 314,
+  "gw_points_mean": 65.98,
+  "histories_missing": 0,
+  "hit_points_mean": 0.05,
+  "managers": 314,
+  "now_within": {
+   "1000": 33,
+   "10000": 128,
+   "100000": 314
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:13:13+00:00",
+  "rank_after_gw": 3,
+  "ranked_then_within": {
+   "1000": 314,
+   "10000": 314,
+   "100000": 314
+  },
+  "top": 1000
+ },
+ "4": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 72,
+   "bboost": 23,
+   "freehit": 13,
+   "none": 276,
+   "wildcard": 180
+  },
+  "coverage": 0.564,
+  "cutoff_total_points": 359,
+  "found": 564,
+  "gw_points_mean": 101.36,
+  "histories_missing": 0,
+  "hit_points_mean": 0.03,
+  "managers": 564,
+  "now_within": {
+   "1000": 78,
+   "10000": 280,
+   "100000": 564
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:13:46+00:00",
+  "rank_after_gw": 4,
+  "ranked_then_within": {
+   "1000": 564,
+   "10000": 564,
+   "100000": 564
+  },
+  "top": 1000
+ },
+ "5": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 19,
+   "bboost": 7,
+   "freehit": 90,
+   "none": 447,
+   "wildcard": 25
+  },
+  "coverage": 0.588,
+  "cutoff_total_points": 414,
+  "found": 588,
+  "gw_points_mean": 63.7,
+  "histories_missing": 0,
+  "hit_points_mean": 0.07,
+  "managers": 588,
+  "now_within": {
+   "1000": 105,
+   "10000": 332,
+   "100000": 588
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:14:21+00:00",
+  "rank_after_gw": 5,
+  "ranked_then_within": {
+   "1000": 588,
+   "10000": 588,
+   "100000": 588
+  },
+  "top": 1000
+ },
+ "6": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 2,
+   "bboost": 18,
+   "freehit": 2,
+   "none": 729,
+   "wildcard": 37
+  },
+  "coverage": 0.788,
+  "cutoff_total_points": 490,
+  "found": 788,
+  "gw_points_mean": 84.3,
+  "histories_missing": 0,
+  "hit_points_mean": 0.06,
+  "managers": 788,
+  "now_within": {
+   "1000": 160,
+   "10000": 487,
+   "100000": 788
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:15:06+00:00",
+  "rank_after_gw": 6,
+  "ranked_then_within": {
+   "1000": 788,
+   "10000": 788,
+   "100000": 788
+  },
+  "top": 1000
+ },
+ "7": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 425,
+   "bboost": 38,
+   "freehit": 2,
+   "none": 438,
+   "wildcard": 4
+  },
+  "coverage": 0.907,
+  "cutoff_total_points": 566,
+  "found": 907,
+  "gw_points_mean": 82.31,
+  "histories_missing": 0,
+  "hit_points_mean": 0.04,
+  "managers": 907,
+  "now_within": {
+   "1000": 229,
+   "10000": 647,
+   "100000": 907
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:15:57+00:00",
+  "rank_after_gw": 7,
+  "ranked_then_within": {
+   "1000": 907,
+   "10000": 907,
+   "100000": 907
+  },
+  "top": 1000
+ },
+ "8": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 2,
+   "bboost": 24,
+   "freehit": 10,
+   "none": 929,
+   "wildcard": 18
+  },
+  "coverage": 0.983,
+  "cutoff_total_points": 618,
+  "found": 983,
+  "gw_points_mean": 57.69,
+  "histories_missing": 0,
+  "hit_points_mean": 0.03,
+  "managers": 983,
+  "now_within": {
+   "1000": 303,
+   "10000": 801,
+   "100000": 983
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:16:50+00:00",
+  "rank_after_gw": 8,
+  "ranked_then_within": {
+   "1000": 983,
+   "10000": 983,
+   "100000": 983
+  },
+  "top": 1000
+ },
+ "9": {
+  "basis": "asof",
+  "chips": {
+   "3xc": 2,
+   "bboost": 13,
+   "freehit": 183,
+   "none": 741,
+   "wildcard": 61
+  },
+  "coverage": 1.0,
+  "cutoff_total_points": 684,
+  "found": 1000,
+  "gw_points_mean": 71.95,
+  "histories_missing": 0,
+  "hit_points_mean": 0.08,
+  "managers": 1000,
+  "now_within": {
+   "1000": 409,
+   "10000": 910,
+   "100000": 1000
+  },
+  "pages_missing": 0,
+  "pool": 45000,
+  "pool_rank_max": 44896,
+  "pool_stopped": "coverage target reached",
+  "pool_total_points_min": 804,
+  "pulled_at_utc": "2026-11-30T03:17:48+00:00",
+  "rank_after_gw": 9,
+  "ranked_then_within": {
+   "1000": 1000,
+   "10000": 1000,
+   "100000": 1000
+  },
+  "top": 1000
+ }
+}
