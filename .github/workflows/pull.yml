@@ -15,6 +15,10 @@ on:
         description: "Also pull per-player element summaries"
         required: false
         default: "false"
+      elite_backfill:
+        description: "Also fill earlier gameweeks of the top managers' squads"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -40,11 +44,16 @@ jobs:
       - name: Daily element summaries
         if: github.event.schedule == '40 6 * * *' || github.event.inputs.elements == 'true'
         run: python collector/pull.py --elements
+      - name: Top managers' squads
+        # counts per player only; does nothing once the current gameweek has its file
+        continue-on-error: true
+        timeout-minutes: 90
+        run: python collector/pull_elite.py ${{ github.event.inputs.elite_backfill == 'true' && '--backfill' || '' }}
       - name: Commit
         run: |
           # an ordinary scheduled run that lands within 25 minutes of the last commit does not
           # commit, so six chances an hour still mean at most about two commits an hour
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "40 6 * * *" ] && [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -lt 1500 ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "40 6 * * *" ] && [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -lt 1500 ] && [ -z "$(git status --porcelain data/elite)" ]; then
             echo "last commit is recent: nothing committed"
             exit 0
           fi
