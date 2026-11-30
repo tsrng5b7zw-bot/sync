@@ -1,0 +1,67 @@
+name: Top managers as of each gameweek
+
+# manual only: rebuilds data/elite/asof/ (counts per player, no ids) with
+# collector/pull_elite_asof.py; the hourly "Pull data" workflow is not touched
+on:
+  workflow_dispatch:
+    inputs:
+      target_from:
+        description: "First gameweek that must reach the coverage target"
+        required: false
+        default: "7"
+      target:
+        description: "Coverage at which the search stops (0 to 1)"
+        required: false
+        default: "0.90"
+      max_pool:
+        description: "Most managers of today's standings to search"
+        required: false
+        default: "150000"
+      minutes:
+        description: "Time limit for the search, in minutes"
+        required: false
+        default: "120"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: elite-asof
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Rebuild
+        timeout-minutes: 210
+        env:
+          TARGET_FROM: ${{ github.event.inputs.target_from }}
+          TARGET: ${{ github.event.inputs.target }}
+          MAX_POOL: ${{ github.event.inputs.max_pool }}
+          MINUTES: ${{ github.event.inputs.minutes }}
+        run: python collector/pull_elite_asof.py --target-from "$TARGET_FROM" --target "$TARGET" --max-pool "$MAX_POOL" --minutes "$MINUTES"
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "fpl-bot"
+          git config user.email "fpl-bot@users.noreply.github.com"
+          git add -A data/elite/asof
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "data: top managers as of each gameweek"
+            # the hourly workflow commits too: rebase onto it before pushing
+            ok=0
+            for i in 1 2 3 4 5; do
+              if git pull --rebase --quiet origin main && git push; then ok=1; break; fi
+              sleep 15
+            done
+            [ "$ok" = 1 ]
+          fi
