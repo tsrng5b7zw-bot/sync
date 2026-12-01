@@ -85,6 +85,27 @@
   },
   "top_as_of_gw": 12
  },
+ "13": {
+  "basis": "live",
+  "chips": {
+   "3xc": 2,
+   "freehit": 31,
+   "none": 964,
+   "wildcard": 3
+  },
+  "group_total_points_max": 910,
+  "group_total_points_min": 853,
+  "gw_points_mean": 0.0,
+  "hit_points_mean": 0.03,
+  "managers": 1000,
+  "pulled_at_utc": "2026-12-01T22:02:33+00:00",
+  "ranked_then_within": {
+   "1000": 845,
+   "10000": 1000,
+   "100000": 1000
+  },
+  "top_as_of_gw": 13
+ },
  "2": {
   "basis": "backfill",
   "chips": {

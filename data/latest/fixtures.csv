@@ -119,7 +119,7 @@ id,event,kickoff_time,team_h,team_a,team_h_difficulty,team_a_difficulty,started,
 115,12,2026-11-29T14:05:00Z,FUL,BOU,3,3,True,True,90,1,2
 120,12,2026-11-29T14:05:00Z,SUN,TOT,3,3,True,True,90,0,2
 111,12,2026-11-29T16:30:00Z,ARS,MCI,4,5,True,True,90,2,2
-125,13,2026-12-01T20:00:00Z,COV,IPS,2,2,False,False,0,,
+125,13,2026-12-01T20:00:00Z,COV,IPS,2,2,True,False,90,2,0
 124,13,2026-12-02T19:30:00Z,CHE,CRY,2,4,False,False,0,,
 126,13,2026-12-02T19:30:00Z,HUL,NFO,3,2,False,False,0,,
 127,13,2026-12-02T19:30:00Z,LIV,SUN,2,4,False,False,0,,
