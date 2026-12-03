@@ -504,6 +504,8 @@ def main():
     print("starters: " + ("\n  " + "\n  ".join(flagged) if flagged else "nobody flagged"))
     if rc: failures.append("starter_risk"); print(tail(out, 3))
     summary["prices"] = moves_in_view; summary["flags"] = flagged
+    summary["bookings"] = next((ln.strip() for ln in out.splitlines() if ln.startswith("bookings:") and "nobody" not in ln), "")
+    if summary["bookings"]: print("  " + summary["bookings"])
 
     # 7. ledger ----------------------------------------------------------------------------------
     section("7. KEEPING SCORE")
@@ -565,6 +567,8 @@ def main():
             what = "OUT" if re.search(r"\sOUT\s", ln) else ("DOUBT" if "DOUBT" in ln else "watch")
             return f"{who} {what}"
         print("flags: " + " | ".join(short(ln) for ln in summary["flags"]))
+    if summary.get("bookings"):
+        print(summary["bookings"])
     if summary["prices"]:
         print("prices: " + " | ".join(re.sub(r"\s+", " ", ln.strip()) for ln in summary["prices"]))
     if "ledger" in summary: print("ledger: " + summary["ledger"].replace("\n", " / "))
