@@ -205,6 +205,7 @@ elements/371.json
 elements/372.json
 elements/375.json
 elements/377.json
+elements/378.json
 elements/379.json
 elements/381.json
 elements/384.json
@@ -469,6 +470,7 @@ entries/m05e097b2/picks_gw10.json
 entries/m05e097b2/picks_gw11.json
 entries/m05e097b2/picks_gw12.json
 entries/m05e097b2/picks_gw13.json
+entries/m05e097b2/picks_gw14.json
 entries/m05e097b2/picks_gw2.json
 entries/m05e097b2/picks_gw3.json
 entries/m05e097b2/picks_gw4.json
@@ -511,6 +513,7 @@ entries/m443e673f/picks_gw10.json
 entries/m443e673f/picks_gw11.json
 entries/m443e673f/picks_gw12.json
 entries/m443e673f/picks_gw13.json
+entries/m443e673f/picks_gw14.json
 entries/m443e673f/picks_gw2.json
 entries/m443e673f/picks_gw3.json
 entries/m443e673f/picks_gw4.json
@@ -544,6 +547,7 @@ entries/m5cc3fdda/picks_gw10.json
 entries/m5cc3fdda/picks_gw11.json
 entries/m5cc3fdda/picks_gw12.json
 entries/m5cc3fdda/picks_gw13.json
+entries/m5cc3fdda/picks_gw14.json
 entries/m5cc3fdda/picks_gw2.json
 entries/m5cc3fdda/picks_gw3.json
 entries/m5cc3fdda/picks_gw4.json
@@ -559,6 +563,7 @@ entries/m6b5b9e77/picks_gw10.json
 entries/m6b5b9e77/picks_gw11.json
 entries/m6b5b9e77/picks_gw12.json
 entries/m6b5b9e77/picks_gw13.json
+entries/m6b5b9e77/picks_gw14.json
 entries/m6b5b9e77/picks_gw2.json
 entries/m6b5b9e77/picks_gw3.json
 entries/m6b5b9e77/picks_gw4.json
@@ -574,6 +579,7 @@ entries/m70cc7b6a/picks_gw10.json
 entries/m70cc7b6a/picks_gw11.json
 entries/m70cc7b6a/picks_gw12.json
 entries/m70cc7b6a/picks_gw13.json
+entries/m70cc7b6a/picks_gw14.json
 entries/m70cc7b6a/picks_gw2.json
 entries/m70cc7b6a/picks_gw3.json
 entries/m70cc7b6a/picks_gw4.json
@@ -589,6 +595,7 @@ entries/m7aa0f2c4/picks_gw10.json
 entries/m7aa0f2c4/picks_gw11.json
 entries/m7aa0f2c4/picks_gw12.json
 entries/m7aa0f2c4/picks_gw13.json
+entries/m7aa0f2c4/picks_gw14.json
 entries/m7aa0f2c4/picks_gw2.json
 entries/m7aa0f2c4/picks_gw3.json
 entries/m7aa0f2c4/picks_gw4.json
@@ -604,6 +611,7 @@ entries/m8ecfbe9b/picks_gw10.json
 entries/m8ecfbe9b/picks_gw11.json
 entries/m8ecfbe9b/picks_gw12.json
 entries/m8ecfbe9b/picks_gw13.json
+entries/m8ecfbe9b/picks_gw14.json
 entries/m8ecfbe9b/picks_gw2.json
 entries/m8ecfbe9b/picks_gw3.json
 entries/m8ecfbe9b/picks_gw4.json
@@ -619,6 +627,7 @@ entries/mac751a52/picks_gw10.json
 entries/mac751a52/picks_gw11.json
 entries/mac751a52/picks_gw12.json
 entries/mac751a52/picks_gw13.json
+entries/mac751a52/picks_gw14.json
 entries/mac751a52/picks_gw2.json
 entries/mac751a52/picks_gw3.json
 entries/mac751a52/picks_gw4.json
@@ -643,6 +652,7 @@ entries/mb3da25ed/picks_gw10.json
 entries/mb3da25ed/picks_gw11.json
 entries/mb3da25ed/picks_gw12.json
 entries/mb3da25ed/picks_gw13.json
+entries/mb3da25ed/picks_gw14.json
 entries/mb3da25ed/picks_gw2.json
 entries/mb3da25ed/picks_gw3.json
 entries/mb3da25ed/picks_gw4.json
@@ -658,6 +668,7 @@ entries/md5c7b575/picks_gw10.json
 entries/md5c7b575/picks_gw11.json
 entries/md5c7b575/picks_gw12.json
 entries/md5c7b575/picks_gw13.json
+entries/md5c7b575/picks_gw14.json
 entries/md5c7b575/picks_gw2.json
 entries/md5c7b575/picks_gw3.json
 entries/md5c7b575/picks_gw4.json
@@ -682,6 +693,7 @@ entries/mf01a73a8/picks_gw10.json
 entries/mf01a73a8/picks_gw11.json
 entries/mf01a73a8/picks_gw12.json
 entries/mf01a73a8/picks_gw13.json
+entries/mf01a73a8/picks_gw14.json
 entries/mf01a73a8/picks_gw2.json
 entries/mf01a73a8/picks_gw3.json
 entries/mf01a73a8/picks_gw4.json
@@ -712,6 +724,8 @@ live_gw12.csv
 live_gw12.json
 live_gw13.csv
 live_gw13.json
+live_gw14.csv
+live_gw14.json
 live_gw5.csv
 live_gw5.json
 live_gw6.csv
