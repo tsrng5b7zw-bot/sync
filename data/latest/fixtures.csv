@@ -158,7 +158,7 @@ id,event,kickoff_time,team_h,team_a,team_h_difficulty,team_a_difficulty,started,
 159,16,2026-12-20T14:00:00Z,NFO,EVE,3,3,True,False,90,2,1
 160,16,2026-12-20T14:00:00Z,SUN,CRY,2,3,True,False,90,2,2
 151,16,2026-12-20T16:30:00Z,ARS,MUN,2,5,True,False,90,3,2
-155,16,2026-12-21T20:00:00Z,CHE,AVL,3,4,False,False,0,,
+155,16,2026-12-21T20:00:00Z,CHE,AVL,3,4,True,False,90,0,2
 161,17,2026-12-26T12:30:00Z,AVL,LEE,3,3,False,False,0,,
 164,17,2026-12-26T15:00:00Z,EVE,SUN,2,3,False,False,0,,
 165,17,2026-12-26T15:00:00Z,FUL,BHA,4,2,False,False,0,,
