@@ -1,8 +1,8 @@
 id,web_name,team,pos,owners,managers
 411,Haaland,MCI,FWD,9,md5c7b575; m70cc7b6a; mf01a73a8; m6b5b9e77; m443e673f; mac751a52; m8ecfbe9b; m5cc3fdda; m05e097b2
-1,Raya,ARS,GK,7,md5c7b575; m70cc7b6a; m7aa0f2c4; m6b5b9e77; m443e673f; mac751a52; m8ecfbe9b
+1,Raya,ARS,GK,7,md5c7b575; m70cc7b6a; m6b5b9e77; m7aa0f2c4; m443e673f; mac751a52; m8ecfbe9b
 8,Calafiori,ARS,DEF,7,m70cc7b6a; mf01a73a8; m7aa0f2c4; m443e673f; mac751a52; m5cc3fdda; m05e097b2
-115,De Cuyper,BHA,DEF,7,m70cc7b6a; mf01a73a8; m7aa0f2c4; m6b5b9e77; m443e673f; m8ecfbe9b; m05e097b2
+115,De Cuyper,BHA,DEF,7,m70cc7b6a; mf01a73a8; m6b5b9e77; m7aa0f2c4; m443e673f; m8ecfbe9b; m05e097b2
 366,Wirtz,LIV,MID,5,md5c7b575; m70cc7b6a; m443e673f; m8ecfbe9b; m05e097b2
 154,Palmer,CHE,MID,5,m70cc7b6a; mf01a73a8; m7aa0f2c4; mac751a52; mb3da25ed
 40,Rogers,CHE,MID,5,mf01a73a8; m7aa0f2c4; m443e673f; mac751a52; m05e097b2
@@ -18,7 +18,7 @@ id,web_name,team,pos,owners,managers
 79,Evanilson,BOU,FWD,3,m70cc7b6a; mf01a73a8; m6b5b9e77
 277,Egan,HUL,DEF,3,m70cc7b6a; mf01a73a8; m443e673f
 4,Gabriel,ARS,DEF,3,mf01a73a8; m8ecfbe9b; mb3da25ed
-112,Van Hecke,TOT,DEF,3,m7aa0f2c4; m6b5b9e77; m5cc3fdda
+112,Van Hecke,TOT,DEF,3,m6b5b9e77; m7aa0f2c4; m5cc3fdda
 388,Guéhi,MCI,DEF,3,mac751a52; m8ecfbe9b; mb3da25ed
 368,Szoboszlai,LIV,MID,3,m8ecfbe9b; m05e097b2; mb3da25ed
 334,Muharemović,LEE,DEF,2,md5c7b575; m6b5b9e77
@@ -28,10 +28,10 @@ id,web_name,team,pos,owners,managers
 68,Tavernier,BOU,MID,2,m70cc7b6a; m6b5b9e77
 53,Manzambi,AVL,MID,2,mf01a73a8; m7aa0f2c4
 51,George Hemmings,AVL,MID,2,mf01a73a8; m5cc3fdda
-127,Gomez,BHA,MID,2,m7aa0f2c4; mac751a52
-259,Diop,IPS,DEF,2,m7aa0f2c4; m6b5b9e77
-165,João Pedro,CHE,FWD,2,m7aa0f2c4; m443e673f
 249,Barry,EVE,FWD,2,m6b5b9e77; mac751a52
+259,Diop,IPS,DEF,2,m6b5b9e77; m7aa0f2c4
+127,Gomez,BHA,MID,2,m7aa0f2c4; mac751a52
+165,João Pedro,CHE,FWD,2,m7aa0f2c4; m443e673f
 399,Cherki,MCI,MID,2,m8ecfbe9b; mb3da25ed
 170,Emegha,CHE,FWD,2,m8ecfbe9b; m05e097b2
 557,Tzolis,ARS,MID,2,m8ecfbe9b; mb3da25ed
@@ -44,9 +44,9 @@ id,web_name,team,pos,owners,managers
 651,J.Angulo,SUN,FWD,1,md5c7b575
 169,Mheuka,CHE,FWD,1,m70cc7b6a
 173,Thomas,COV,DEF,1,mf01a73a8
+6,Saliba,ARS,DEF,1,m6b5b9e77
 379,Isak,LIV,FWD,1,m7aa0f2c4
 58,Forster,BOU,GK,1,m7aa0f2c4
-6,Saliba,ARS,DEF,1,m6b5b9e77
 52,Alysson,AVL,MID,1,m443e673f
 323,McAteer,IPS,MID,1,m443e673f
 362,Jacquet,LIV,DEF,1,mac751a52
