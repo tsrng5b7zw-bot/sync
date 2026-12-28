@@ -33,8 +33,8 @@ id,web_name,team,pos,owners,managers
 127,Gomez,BHA,MID,2,m7aa0f2c4; mac751a52
 165,João Pedro,CHE,FWD,2,m7aa0f2c4; m443e673f
 399,Cherki,MCI,MID,2,m8ecfbe9b; mb3da25ed
-170,Emegha,CHE,FWD,2,m8ecfbe9b; m05e097b2
 557,Tzolis,ARS,MID,2,m8ecfbe9b; mb3da25ed
+170,Emegha,CHE,FWD,2,m8ecfbe9b; m05e097b2
 155,Enzo,MCI,MID,2,m05e097b2; mb3da25ed
 356,Virgil,LIV,DEF,2,m05e097b2; mb3da25ed
 566,Silva,BOU,DEF,1,md5c7b575
@@ -57,14 +57,14 @@ id,web_name,team,pos,owners,managers
 159,Caicedo,CHE,MID,1,m8ecfbe9b
 556,Targett,HUL,DEF,1,m8ecfbe9b
 552,Brobbey,SUN,FWD,1,m8ecfbe9b
-586,Mendy,HUL,DEF,1,m5cc3fdda
 418,Maguire,MUN,DEF,1,m5cc3fdda
-367,Gakpo,LIV,MID,1,m5cc3fdda
+586,Mendy,HUL,DEF,1,m5cc3fdda
+201,Muñoz,NFO,DEF,1,m5cc3fdda
 397,Semenyo,MCI,MID,1,m5cc3fdda
 167,Delap,NFO,FWD,1,m5cc3fdda
-464,Wissa,NEW,FWD,1,m5cc3fdda
 495,Austin,TOT,GK,1,m5cc3fdda
-201,Muñoz,NFO,DEF,1,m5cc3fdda
+367,Gakpo,LIV,MID,1,m5cc3fdda
+464,Wissa,NEW,FWD,1,m5cc3fdda
 391,Gvardiol,MCI,DEF,1,m05e097b2
 61,Truffert,BOU,DEF,1,m05e097b2
 78,Kroupi.Jr,BOU,MID,1,m05e097b2
