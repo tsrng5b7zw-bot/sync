@@ -4,8 +4,8 @@ id,web_name,team,pos,owners,managers
 1,Raya,ARS,GK,7,md5c7b575; m70cc7b6a; m6b5b9e77; m443e673f; m7aa0f2c4; m8ecfbe9b; mac751a52
 366,Wirtz,LIV,MID,5,m70cc7b6a; m443e673f; m8ecfbe9b; mac751a52; m05e097b2
 166,N.Jackson,AVL,FWD,5,m70cc7b6a; mf01a73a8; m443e673f; m7aa0f2c4; mac751a52
-8,Calafiori,ARS,DEF,5,mf01a73a8; m7aa0f2c4; mac751a52; m5cc3fdda; m05e097b2
 40,Rogers,CHE,MID,5,mf01a73a8; m443e673f; m7aa0f2c4; mac751a52; m05e097b2
+8,Calafiori,ARS,DEF,5,mf01a73a8; m7aa0f2c4; mac751a52; m5cc3fdda; m05e097b2
 60,Hill,BOU,DEF,4,md5c7b575; m70cc7b6a; m443e673f; m7aa0f2c4
 124,Groß,BHA,MID,4,md5c7b575; m70cc7b6a; m6b5b9e77; m443e673f
 165,João Pedro,CHE,FWD,4,m70cc7b6a; m443e673f; m7aa0f2c4; mac751a52
@@ -29,8 +29,8 @@ id,web_name,team,pos,owners,managers
 127,Gomez,BHA,MID,2,m7aa0f2c4; mac751a52
 388,Guéhi,MCI,DEF,2,m8ecfbe9b; mb3da25ed
 399,Cherki,MCI,MID,2,m8ecfbe9b; mb3da25ed
-170,Emegha,CHE,FWD,2,m8ecfbe9b; m05e097b2
 557,Tzolis,ARS,MID,2,m8ecfbe9b; mb3da25ed
+170,Emegha,CHE,FWD,2,m8ecfbe9b; m05e097b2
 155,Enzo,MCI,MID,2,m05e097b2; mb3da25ed
 356,Virgil,LIV,DEF,2,m05e097b2; mb3da25ed
 566,Silva,BOU,DEF,1,md5c7b575
@@ -56,12 +56,12 @@ id,web_name,team,pos,owners,managers
 556,Targett,HUL,DEF,1,m8ecfbe9b
 552,Brobbey,SUN,FWD,1,m8ecfbe9b
 503,Van de Ven,TOT,DEF,1,mac751a52
-362,Jacquet,LIV,DEF,1,mac751a52
 279,Ajayi,HUL,DEF,1,mac751a52
+362,Jacquet,LIV,DEF,1,mac751a52
 98,Janelt,BRE,MID,1,mac751a52
 32,Cash,AVL,DEF,1,mac751a52
-586,Mendy,HUL,DEF,1,m5cc3fdda
 418,Maguire,MUN,DEF,1,m5cc3fdda
+586,Mendy,HUL,DEF,1,m5cc3fdda
 367,Gakpo,LIV,MID,1,m5cc3fdda
 397,Semenyo,MCI,MID,1,m5cc3fdda
 167,Delap,NFO,FWD,1,m5cc3fdda
