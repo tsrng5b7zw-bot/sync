@@ -1,7 +1,7 @@
 id,web_name,team,pos,owners,managers
-411,Haaland,MCI,FWD,10,md5c7b575; m70cc7b6a; mf01a73a8; m6b5b9e77; m443e673f; m7aa0f2c4; m8ecfbe9b; mac751a52; m5cc3fdda; m05e097b2
-115,De Cuyper,BHA,DEF,8,md5c7b575; m70cc7b6a; mf01a73a8; m6b5b9e77; m443e673f; m7aa0f2c4; m8ecfbe9b; m05e097b2
-1,Raya,ARS,GK,7,md5c7b575; m70cc7b6a; m6b5b9e77; m443e673f; m7aa0f2c4; m8ecfbe9b; mac751a52
+411,Haaland,MCI,FWD,10,md5c7b575; m70cc7b6a; m6b5b9e77; mf01a73a8; m443e673f; m8ecfbe9b; m7aa0f2c4; mac751a52; m5cc3fdda; m05e097b2
+115,De Cuyper,BHA,DEF,8,md5c7b575; m70cc7b6a; m6b5b9e77; mf01a73a8; m443e673f; m8ecfbe9b; m7aa0f2c4; m05e097b2
+1,Raya,ARS,GK,7,md5c7b575; m70cc7b6a; m6b5b9e77; m443e673f; m8ecfbe9b; m7aa0f2c4; mac751a52
 366,Wirtz,LIV,MID,5,m70cc7b6a; m443e673f; m8ecfbe9b; mac751a52; m05e097b2
 165,João Pedro,CHE,FWD,5,m70cc7b6a; mf01a73a8; m443e673f; m7aa0f2c4; mac751a52
 40,Rogers,CHE,MID,5,mf01a73a8; m443e673f; m7aa0f2c4; mac751a52; m05e097b2
@@ -9,29 +9,29 @@ id,web_name,team,pos,owners,managers
 453,Barnes,NEW,MID,4,md5c7b575; m70cc7b6a; m6b5b9e77; m05e097b2
 124,Groß,BHA,MID,4,md5c7b575; m70cc7b6a; m6b5b9e77; m443e673f
 166,N.Jackson,AVL,FWD,4,m70cc7b6a; mf01a73a8; m7aa0f2c4; mac751a52
-109,Verbruggen,BHA,GK,4,m70cc7b6a; mf01a73a8; m6b5b9e77; m5cc3fdda
-15,Ødegaard,ARS,MID,4,mf01a73a8; m6b5b9e77; mac751a52; m5cc3fdda
+109,Verbruggen,BHA,GK,4,m70cc7b6a; m6b5b9e77; mf01a73a8; m5cc3fdda
+15,Ødegaard,ARS,MID,4,m6b5b9e77; mf01a73a8; mac751a52; m5cc3fdda
 426,B.Fernandes,MUN,MID,3,md5c7b575; m6b5b9e77; m5cc3fdda
 572,Tzolakis,HUL,GK,3,md5c7b575; mf01a73a8; m443e673f
 277,Egan,HUL,DEF,3,m70cc7b6a; mf01a73a8; m443e673f
-334,Muharemović,LEE,DEF,3,mf01a73a8; m6b5b9e77; m7aa0f2c4
-154,Palmer,CHE,MID,3,mf01a73a8; m7aa0f2c4; mb3da25ed
+334,Muharemović,LEE,DEF,3,m6b5b9e77; mf01a73a8; m7aa0f2c4
 112,Van Hecke,TOT,DEF,3,m6b5b9e77; m7aa0f2c4; m5cc3fdda
+154,Palmer,CHE,MID,3,mf01a73a8; m7aa0f2c4; mb3da25ed
 4,Gabriel,ARS,DEF,3,m443e673f; m8ecfbe9b; mb3da25ed
 57,Petrović,BOU,GK,3,m8ecfbe9b; mac751a52; mb3da25ed
 8,Calafiori,ARS,DEF,3,mac751a52; m5cc3fdda; m05e097b2
 346,Calvert-Lewin,LEE,FWD,2,md5c7b575; m443e673f
 68,Tavernier,BOU,MID,2,m70cc7b6a; m6b5b9e77
 229,Tarkowski,EVE,DEF,2,m70cc7b6a; mb3da25ed
+259,Diop,IPS,DEF,2,m6b5b9e77; m7aa0f2c4
 53,Manzambi,AVL,MID,2,mf01a73a8; m7aa0f2c4
 51,George Hemmings,AVL,MID,2,mf01a73a8; m5cc3fdda
-259,Diop,IPS,DEF,2,m6b5b9e77; m7aa0f2c4
-127,Gomez,BHA,MID,2,m7aa0f2c4; mac751a52
 388,Guéhi,MCI,DEF,2,m8ecfbe9b; mb3da25ed
 368,Szoboszlai,LIV,MID,2,m8ecfbe9b; mb3da25ed
 399,Cherki,MCI,MID,2,m8ecfbe9b; mb3da25ed
 170,Emegha,CHE,FWD,2,m8ecfbe9b; m05e097b2
 557,Tzolis,ARS,MID,2,m8ecfbe9b; mb3da25ed
+127,Gomez,BHA,MID,2,m7aa0f2c4; mac751a52
 356,Virgil,LIV,DEF,2,m05e097b2; mb3da25ed
 566,Silva,BOU,DEF,1,md5c7b575
 480,Gibbs-White,NFO,MID,1,md5c7b575
@@ -41,20 +41,20 @@ id,web_name,team,pos,owners,managers
 651,J.Angulo,SUN,FWD,1,md5c7b575
 330,Bogle,LEE,DEF,1,m70cc7b6a
 86,Lewis-Potter,BRE,MID,1,m70cc7b6a
-504,Vuskovic,BHA,DEF,1,mf01a73a8
-173,Thomas,COV,DEF,1,mf01a73a8
 249,Barry,EVE,FWD,1,m6b5b9e77
 6,Saliba,ARS,DEF,1,m6b5b9e77
 79,Evanilson,BOU,FWD,1,m6b5b9e77
+504,Vuskovic,BHA,DEF,1,mf01a73a8
+173,Thomas,COV,DEF,1,mf01a73a8
 52,Alysson,AVL,MID,1,m443e673f
 534,Hume,SUN,DEF,1,m443e673f
 323,McAteer,IPS,MID,1,m443e673f
-58,Forster,BOU,GK,1,m7aa0f2c4
-105,Anthony,BRE,MID,1,m7aa0f2c4
 449,Hall,NEW,DEF,1,m8ecfbe9b
 159,Caicedo,CHE,MID,1,m8ecfbe9b
 556,Targett,HUL,DEF,1,m8ecfbe9b
 552,Brobbey,SUN,FWD,1,m8ecfbe9b
+58,Forster,BOU,GK,1,m7aa0f2c4
+105,Anthony,BRE,MID,1,m7aa0f2c4
 503,Van de Ven,TOT,DEF,1,mac751a52
 362,Jacquet,LIV,DEF,1,mac751a52
 279,Ajayi,HUL,DEF,1,mac751a52
